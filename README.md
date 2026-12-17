@@ -23,3 +23,9 @@
 - ⚙️ I like backend work: REST APIs, authentication, databases and tooling
 - 🛠️ Recent work: 6 public projects, 520+ commits, 120+ REST endpoints and 70+ automated tests
 - 📫 Reach me on LinkedIn or by email (links above)
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,go,js,ts,react,tailwind,postgres,mysql,mongodb,docker,git,github,linux,maven,postman&perline=9" alt="Tech stack"/>
+</p>
