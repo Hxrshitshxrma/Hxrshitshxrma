@@ -68,3 +68,20 @@
 </table>
 
 More: [blog-app-backend-springboot](https://github.com/Hxrshitshxrma/blog-app-backend-springboot) · [password-generator](https://github.com/Hxrshitshxrma/password-generator)
+
+## GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Hxrshitshxrma&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hxrshitshxrma&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hxrshitshxrma&theme=tokyonight&hide_border=true" alt="Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Hxrshitshxrma&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
