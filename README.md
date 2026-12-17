@@ -85,3 +85,5 @@ More: [blog-app-backend-springboot](https://github.com/Hxrshitshxrma/blog-app-ba
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+
+<!-- Profile README for Hxrshitshxrma -->
