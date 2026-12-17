@@ -16,3 +16,10 @@
 </p>
 
 ---
+
+## About me
+
+- 🎓 Third-year B.Tech Computer Science student at Shri Mata Vaishno Devi University (2023 - 2027)
+- ⚙️ I like backend work: REST APIs, authentication, databases and tooling
+- 🛠️ Recent work: 6 public projects, 520+ commits, 120+ REST endpoints and 70+ automated tests
+- 📫 Reach me on LinkedIn or by email (links above)
