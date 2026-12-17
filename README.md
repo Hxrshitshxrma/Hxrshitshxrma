@@ -29,3 +29,42 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,go,js,ts,react,tailwind,postgres,mysql,mongodb,docker,git,github,linux,maven,postman&perline=9" alt="Tech stack"/>
 </p>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/Hxrshitshxrma/ashaura">Ashaura</a></h3>
+      <p>E-commerce backend with 67 REST endpoints, 18 entities, payments, coupons, reviews and an admin API.</p>
+      <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎤 <a href="https://github.com/Hxrshitshxrma/Backend_exit_interview">Exit Interview Platform</a></h3>
+      <p>FastAPI backend with 30 endpoints, 67 tests, file import, report export and AI webhook callbacks.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌅 <a href="https://github.com/Hxrshitshxrma/Horizon">Horizon</a></h3>
+      <p>Self-hosted ngrok-style tunnel: Go server, CLI client and a React dashboard over WebSockets.</p>
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏢 <a href="https://github.com/Hxrshitshxrma/multi-tenant-saas-backend">Multi-Tenant SaaS Backend</a></h3>
+      <p>Policy-driven authorization engine with tenant isolation, JWT auth and Flyway migrations.</p>
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+More: [blog-app-backend-springboot](https://github.com/Hxrshitshxrma/blog-app-backend-springboot) · [password-generator](https://github.com/Hxrshitshxrma/password-generator)
